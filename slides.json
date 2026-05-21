@@ -1,0 +1,98 @@
+[
+  {
+    "src": "assets/panel_01.jpg",
+    "label": "Página 1 · Viñeta 1"
+  },
+  {
+    "src": "assets/panel_02.jpg",
+    "label": "Página 1 · Viñeta 2"
+  },
+  {
+    "src": "assets/panel_03.jpg",
+    "label": "Página 1 · Viñeta 3"
+  },
+  {
+    "src": "assets/panel_04.jpg",
+    "label": "Página 1 · Viñeta 4"
+  },
+  {
+    "src": "assets/panel_05.jpg",
+    "label": "Página 1 · Viñeta 5"
+  },
+  {
+    "src": "assets/panel_06.jpg",
+    "label": "Página 1 · Viñeta 6"
+  },
+  {
+    "src": "assets/panel_07.jpg",
+    "label": "Página 2 · Viñeta 1"
+  },
+  {
+    "src": "assets/panel_08.jpg",
+    "label": "Página 2 · Viñeta 2"
+  },
+  {
+    "src": "assets/panel_09.jpg",
+    "label": "Página 2 · Viñeta 3"
+  },
+  {
+    "src": "assets/panel_10.jpg",
+    "label": "Página 2 · Viñeta 4"
+  },
+  {
+    "src": "assets/panel_11.jpg",
+    "label": "Página 2 · Viñeta 5"
+  },
+  {
+    "src": "assets/panel_12.jpg",
+    "label": "Página 2 · Viñeta 6"
+  },
+  {
+    "src": "assets/panel_13.jpg",
+    "label": "Página 3 · Viñeta 1"
+  },
+  {
+    "src": "assets/panel_14.jpg",
+    "label": "Página 3 · Viñeta 2"
+  },
+  {
+    "src": "assets/panel_15.jpg",
+    "label": "Página 3 · Viñeta 3"
+  },
+  {
+    "src": "assets/panel_16.jpg",
+    "label": "Página 3 · Viñeta 4"
+  },
+  {
+    "src": "assets/panel_17.jpg",
+    "label": "Página 3 · Viñeta 5"
+  },
+  {
+    "src": "assets/panel_18.jpg",
+    "label": "Página 3 · Viñeta 6"
+  },
+  {
+    "src": "assets/panel_19.jpg",
+    "label": "Página 4 · Viñeta 1"
+  },
+  {
+    "src": "assets/panel_20.jpg",
+    "label": "Página 4 · Viñeta 2"
+  },
+  {
+    "src": "assets/panel_21.jpg",
+    "label": "Página 4 · Viñeta 3"
+  },
+  {
+    "src": "assets/panel_22.jpg",
+    "label": "Página 4 · Viñeta 4"
+  },
+  {
+    "src": "assets/panel_23.jpg",
+    "label": "Página 4 · Viñeta 5"
+  },
+  {
+    "src": "assets/panel_24.jpg",
+    "label": "Página 4 · Viñeta 6"
+  }
+]
